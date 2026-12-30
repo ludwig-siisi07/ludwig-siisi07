@@ -25,6 +25,7 @@
 </div>
 
 🤓 About Me
+
 Aspiring electronics engineer, learning to code so I can build control systems, data-driven apps and web tools, and contribute to open source.
 
 🧑🏽‍💻 Tech Stack
